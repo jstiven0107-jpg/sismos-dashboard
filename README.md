@@ -12,9 +12,9 @@ El tablero responde: ¿dónde ocurren los sismos fuertes?, ¿qué tan fuertes y 
 
 ## Captura del dashboard
 
-![Dashboard funcionando](img/dashboard_inicio.png)
+![Dashboard funcionando](dashboard_inicio.png)
 
-![Sección de hallazgos](img/dashboard_hallazgos.png)
+![Sección de hallazgos](dashboard_hallazgos.png)
 
 ## Dashboard publicado
 
